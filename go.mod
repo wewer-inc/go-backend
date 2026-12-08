@@ -1,6 +1,6 @@
 module github.com/YOUR_GITHUB_ORG/YOUR_APP_NAME
 
-go 1.27.4
+go 1.26.11
 
 require (
 	github.com/alicebob/miniredis/v2 v2.40.0
