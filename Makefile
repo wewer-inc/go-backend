@@ -47,10 +47,10 @@ GOSEC_FLAGS    ?= -severity medium -confidence medium
 
 # Pinned tool versions — keep in sync with .github/workflows/ci.yml. Must
 # support the Go toolchain in go.mod (older releases fail to build on newer Go).
-GOLANGCI_VERSION ?= v2.12.2
-STATICCHECK_VERSION ?= 2026.1
+GOLANGCI_VERSION ?= v2.15.0
+STATICCHECK_VERSION ?= 2026.2.2
 GOVULNCHECK_VERSION ?= v1.2.0
-GOSEC_VERSION ?= v2.27.1
+GOSEC_VERSION ?= v2.30.0
 GREMLINS_VERSION ?= v0.6.0
 MUTATE_PKGS ?= internal/platform/authz internal/platform/auth internal/http/middleware internal/http/middleware/ratelimit
 
